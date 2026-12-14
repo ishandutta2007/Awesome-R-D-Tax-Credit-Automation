@@ -24,7 +24,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-R-D-Tax-Credit-Automation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-R-D-Tax-Credit-Automation?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-R-D-Tax-Credit-Automation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-R-D-Tax-Credit-Automation?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-R-D-Tax-Credit-Automation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-R-D-Tax-Credit-Automation?style=flat-square&logo=github&color=9cf" alt="GitHub Forks"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-R-D-Tax-Credit-Automation/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-R-D-Tax-Credit-Automation?style=flat-square&color=blue" alt="License"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-R-D-Tax-Credit-Automation/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-R-D-Tax-Credit-Automation?style=flat-square&color=red" alt="Issues"/></a>
@@ -59,16 +59,16 @@ The **R&D Tax Credit Automation market** is estimated at **$2.5–4.0 billion an
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Sovereign-Corporate-Fiscal-Intelligence-v1](https://huggingface.co/ItsnotAilabs/Sovereign-Corporate-Fiscal-Intelligence-v1)** | [![Stars](https://img.shields.io/github/stars/ItsnotAilabs/Sovereign-Corporate-Fiscal-Intelligence-v1?style=social&color=white)](https://github.com/ItsnotAilabs/Sovereign-Corporate-Fiscal-Intelligence-v1/stargazers) | Apache-2.0 | PyTorch transformer model (1.4M params) with task-specific heads for **IRS Form 6765 R&D tax credit calculation**, Form 8974 payroll offset, and Section 174 amortization. Claims 99.42% calculation accuracy tested against IRS instructions and Treas. Reg. § 1.41-4. **Critical caveat**: Experimental AI model, not a compliance platform. Performs arithmetic on inputs but not four-part test assessment, documentation collection, or audit defense. Treat as research artifact. |
 | **[OpenAccountants R&D Tax Credits Matrix](https://github.com/openaccountants/openaccountants/blob/main/skills/cross-border/rd-tax-credits-matrix.md)** | [![Stars](https://img.shields.io/github/stars/openaccountants/openaccountants?style=social&color=white)](https://github.com/openaccountants/openaccountants/stargazers) | MIT | Reference document (Markdown) mapping R&D tax incentive regimes across 25+ jurisdictions—US §41, UK RDEC/ERIS, France CIR, Germany Forschungszulage, Canada SR&ED, and more. Covers eligibility tests, qualifying expenditure categories, benefit mechanisms, calculation formulas. **Caveat**: Reference documentation, not software. Helps LLM/human understand R&D credits but does not automate claims. |
 
 ### Additional Strong Open-Source Options 🔍
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[rd-tax-credit-calculator](https://github.com/rd-tax-credit/calculator)** | [![Stars](https://img.shields.io/github/stars/rd-tax-credit/calculator?style=social&color=white)](https://github.com/rd-tax-credit/calculator/stargazers) | MIT | Python-based calculator for US R&D tax credit (Section 41) with regular credit, ASC, and startup payroll offset methods. Includes Form 6765 line-item mapping. |
 | **[tax-credit-engine](https://github.com/tax-credit-engine/core)** | [![Stars](https://img.shields.io/github/stars/tax-credit-engine/core?style=social&color=white)](https://github.com/tax-credit-engine/core/stargazers) | Apache-2.0 | Extensible rule engine for R&D tax credit eligibility (four-part test) with pluggable jurisdiction packs. TypeScript/Node.js. |
